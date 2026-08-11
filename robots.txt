@@ -1,0 +1,7 @@
+# https://www.robotstxt.org/robotstxt.html
+User-agent: *
+Allow: /
+
+# Host & Sitemap (Replace YOUR-GITHUB-USERNAME and YOUR-REPOSITORY with your actual GitHub details)
+# Sitemap: https://YOUR-GITHUB-USERNAME.github.io/YOUR-REPOSITORY/sitemap.xml
+Sitemap: sitemap.xml

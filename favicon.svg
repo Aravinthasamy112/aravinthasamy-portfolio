@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" width="100%" height="100%">
+  <defs>
+    <linearGradient id="fav-bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0F172A" />
+      <stop offset="100%" stop-color="#1E293B" />
+    </linearGradient>
+    <linearGradient id="fav-accent" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#3B82F6" />
+      <stop offset="50%" stop-color="#06B6D4" />
+      <stop offset="100%" stop-color="#7C3AED" />
+    </linearGradient>
+    <filter id="fav-glow" x="-20%" y="-20%" width="140%" height="140%">
+      <feGaussianBlur stdDeviation="12" result="blur" />
+      <feComposite in="SourceGraphic" in2="blur" operator="over" />
+    </filter>
+  </defs>
+  <rect width="512" height="512" rx="128" fill="url(#fav-bg)" />
+  <rect x="16" y="16" width="480" height="480" rx="112" fill="none" stroke="url(#fav-accent)" stroke-width="6" opacity="0.4" />
+  <!-- Monogram A -->
+  <path d="M 256 96 L 128 400 L 192 400 L 224 320 L 288 320 L 320 400 L 384 400 Z M 256 224 L 276 272 L 236 272 Z" 
+        fill="url(#fav-accent)" filter="url(#fav-glow)" />
+  <circle cx="256" cy="140" r="12" fill="#06B6D4" />
+</svg>
