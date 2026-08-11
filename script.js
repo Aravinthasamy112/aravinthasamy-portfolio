@@ -324,11 +324,33 @@ document.addEventListener('DOMContentLoaded', () => {
     });
 
     // Certificate Viewer Modal Trigger
+    const certificateImages = {
+      'Data Analytics': 'assets/certificates/data-analytics.jpg',
+      'Machine Learning': 'assets/certificates/machine-learning.jpg',
+      'Data Science': 'assets/certificates/data-science.jpg',
+      'Microsoft Advanced Excel': 'assets/certificates/microsoft-advanced-excel.jpg',
+      'Generative AI & RAG': 'assets/certificates/generative-ai-rag.jpg',
+      'Data Science & Analytics': 'assets/certificates/data-science-analytics.jpg',
+      'Excel Dashboard Creation': 'assets/certificates/excel-dashboard-creation.jpg',
+      'Power BI Dashboard Creation': 'assets/certificates/power-bi-dashboard-creation.jpg',
+      'MongoDB Basics': 'assets/certificates/mongodb-basics.jpg',
+      'Full Stack Development in Python': 'assets/certificates/full-stack-development-python.jpg',
+      'Cyber Security Awareness and Security Measures': 'assets/certificates/cyber-security.jpg',
+      'IoT Network Specialist': 'assets/certificates/iot-network-specialist.jpg',
+      'AI Through the Lens of Tamil': 'assets/certificates/ai-through-tamil.jpg'
+    };
+
     document.querySelectorAll('.view-cert-btn').forEach(btn => {
       btn.addEventListener('click', () => {
         const certTitle = btn.getAttribute('data-cert-title');
         if (certModal) {
           document.getElementById('modal-cert-title').textContent = certTitle || 'Certification';
+          const certImage = document.getElementById('modal-cert-image');
+          const imagePath = certificateImages[certTitle];
+          if (certImage && imagePath) {
+            certImage.src = imagePath;
+            certImage.alt = `${certTitle} certificate`;
+          }
           openModal(certModal);
         }
       });
